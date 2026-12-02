@@ -20,7 +20,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
 ]
 dependencies = [
-    "yt-dlp>=2026.3.17",
+    "yt-dlp[curl-cffi]>=2026.3.17",
     "rich>=13.0.0",
     "plyer>=2.1.0",
 ]
