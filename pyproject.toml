@@ -7,7 +7,7 @@ name = "vega-dlp"
 dynamic = ["version"]
 description = "Universal CLI video downloader (YouTube, TikTok, Instagram, etc.) built on yt-dlp, with a modern rich-powered interface."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "Poutoo" }]
 keywords = ["youtube", "tiktok", "instagram", "download", "yt-dlp", "cli", "video"]
@@ -20,7 +20,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
 ]
 dependencies = [
-    "yt-dlp[curl-cffi]>=2026.3.17",
+    "yt-dlp[curl-cffi]>=2026.12.12",
     "rich>=13.0.0",
     "plyer>=2.1.0",
 ]
